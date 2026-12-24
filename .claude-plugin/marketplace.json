@@ -1,0 +1,17 @@
+{
+  "name": "velocityspy",
+  "owner": {
+    "name": "VelocitySpy",
+    "url": "https://velocityspy.com"
+  },
+  "plugins": [
+    {
+      "name": "velocityspy",
+      "source": "./",
+      "description": "Find winning TikTok Shop products: views gained per hour, creators, shops and units sold. Free account to start."
+    }
+  ],
+  "metadata": {
+    "description": "Find winning TikTok Shop products from Claude, with VelocitySpy data"
+  }
+}

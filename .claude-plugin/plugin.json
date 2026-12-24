@@ -1,0 +1,19 @@
+{
+  "name": "velocityspy",
+  "version": "1.0.0",
+  "description": "Find winning TikTok Shop products: views gained per hour, creators, shops and units sold, read from public pages",
+  "author": {
+    "name": "VelocitySpy",
+    "url": "https://velocityspy.com"
+  },
+  "homepage": "https://velocityspy.com",
+  "license": "MIT",
+  "keywords": [
+    "tiktok shop",
+    "dropshipping",
+    "product research",
+    "winning products",
+    "ecommerce"
+  ],
+  "repository": "https://github.com/velocityspy/skills"
+}

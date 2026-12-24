@@ -1,0 +1,63 @@
+# VelocitySpy skills
+
+Ask your AI what to sell on TikTok Shop, and get an answer from measured data instead of a guess.
+
+On its own, an AI cannot see what is moving on TikTok today. We asked Claude for a product to sell ten times: it gave six different products, and said ten times out of ten that it could not see live TikTok Shop data. Connected to VelocitySpy, it gave the same product four times out of four (23 December 2026, [the test](https://velocityspy.com/connect-ai/)).
+
+VelocitySpy reads TikTok videos and TikTok Shop pages every day. It measures how many views each video gains per hour, how many creators post a product, which shops sell it, at what price, and how many units a day.
+
+## What is inside
+
+- **find-winning-products**: a skill that tells your AI how to judge a product. Is it one lucky video or a real wave? Is it still rising? What could go wrong?
+- **The VelocitySpy connector**: gives your AI the numbers. Read only.
+
+You need a VelocitySpy account. [The free one](https://app.velocityspy.com/signup) is enough to start, no card.
+
+## Install
+
+**Claude, on the web or in the app.** Add the connector first: [the steps](https://app.velocityspy.com/connect-ai), about a minute. That is enough to ask questions. To add the skill too, download this repository, make a ZIP of the folder `skills/find-winning-products`, and upload it in Claude's skills page.
+
+**Claude Code.** Two commands bring both:
+
+    /plugin marketplace add velocityspy/skills
+    /plugin install velocityspy@velocityspy
+
+Then type `/mcp`, choose velocityspy and sign in.
+
+**Cursor, Codex and other agents.**
+
+    npx skills add velocityspy/skills
+
+Then add the connector: [the steps](https://app.velocityspy.com/connect-ai).
+
+**ChatGPT.** Custom connectors are open to Business, Enterprise and Edu: [the steps](https://app.velocityspy.com/connect-ai).
+
+## Then ask
+
+- Find me 3 winning products for TikTok Shop under $30. Which one would you test first?
+- What is taking off in pet supplies today?
+- Is the herb scissors product still growing, or already over?
+
+## What each plan reads
+
+| | Free | Starter | Pro |
+|---|---|---|---|
+| Fastest products | top 30 | all | all |
+| Full product pages | 3 a day | all | all |
+| Search, prices, shops | no | yes | yes |
+| Units sold, sales per day | no | no | yes |
+| Questions a day | 50 | 200 | 400 |
+
+When your plan does not show something that matters for the answer, the skill asks your AI to say so once, with the free way to check it by hand.
+
+## What it does not do
+
+- It is not real time. Videos are read again and again, and every figure has its date.
+- It has no supplier prices and no margins. Check those yourself.
+- It does not promise that a product will win. It shows what is moving now.
+
+## Your data
+
+The connector only reads. It receives the question your AI sends to the tool (for example "lamp, under $30"), never your conversation. [Privacy](https://velocityspy.com/privacy-policy/)
+
+Made by [VelocitySpy](https://velocityspy.com). MIT License.

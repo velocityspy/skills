@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "velocityspy": {
+      "type": "http",
+      "url": "https://api.velocityspy.com/ai"
+    }
+  }
+}
