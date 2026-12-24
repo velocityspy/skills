@@ -4,18 +4,18 @@ Ask your AI what to sell on TikTok Shop, and get an answer from measured data in
 
 On its own, an AI cannot see what is moving on TikTok today. We asked Claude for a product to sell ten times: it gave six different products, and said ten times out of ten that it could not see live TikTok Shop data. Connected to VelocitySpy, it gave the same product four times out of four (23 December 2026, [the test](https://velocityspy.com/connect-ai/)).
 
-VelocitySpy reads TikTok videos and TikTok Shop pages every day. It measures how many views each video gains per hour, how many creators post a product, which shops sell it, at what price, and how many units a day.
+VelocitySpy tracks TikTok product videos and TikTok Shop listings. It measures how many views each video gains per hour, how many creators post a product, which shops sell it, at what price, and how many units a day.
 
 ## What is inside
 
 - **find-winning-products**: a skill that tells your AI how to judge a product. Is it one lucky video or a real wave? Is it still rising? What could go wrong?
-- **The VelocitySpy connector**: gives your AI the numbers. Read only.
+- **The VelocitySpy connector**: gives your AI the numbers, and the same method through a tool, so it works in every AI app. Read only.
 
 You need a VelocitySpy account. [The free one](https://app.velocityspy.com/signup) is enough to start, no card.
 
 ## Install
 
-**Claude, on the web or in the app.** Add the connector: [the steps](https://app.velocityspy.com/connect-ai), about a minute. You sign in to VelocitySpy and press Allow. Nothing to download.
+**Claude, on the web or in the app.** On a computer, press [Add to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=VelocitySpy&connectorUrl=https%3A%2F%2Fapi.velocityspy.com%2Fai): Claude opens with the name and address filled in. Confirm, sign in to VelocitySpy and press Allow. Nothing to download, and the connector brings the method with it. By hand: [the steps](https://velocityspy.com/connect-ai/).
 
 **Claude Code.** Two commands bring both:
 
