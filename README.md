@@ -15,7 +15,7 @@ You need a VelocitySpy account. [The free one](https://app.velocityspy.com/signu
 
 ## Install
 
-**Claude, on the web or in the app.** Add the connector first: [the steps](https://app.velocityspy.com/connect-ai), about a minute. That is enough to ask questions. To add the skill too, download this repository, make a ZIP of the folder `skills/find-winning-products`, and upload it in Claude's skills page.
+**Claude, on the web or in the app.** Add the connector: [the steps](https://app.velocityspy.com/connect-ai), about a minute. You sign in to VelocitySpy and press Allow. Nothing to download.
 
 **Claude Code.** Two commands bring both:
 
