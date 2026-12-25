@@ -1,10 +1,10 @@
 # VelocitySpy skills
 
-Ask your AI what to sell on TikTok Shop, and get an answer from measured data instead of a guess.
+Ask your AI what to sell, wherever you sell (a Shopify store, your own site, cash on delivery, TikTok Shop), and get an answer from measured data instead of a guess.
 
 On its own, an AI cannot see what is moving on TikTok today. We asked Claude for a product to sell ten times: it gave six different products, and said ten times out of ten that it could not see live TikTok Shop data. Connected to VelocitySpy, it gave the same product four times out of four (23 December 2026, [the test](https://velocityspy.com/connect-ai/)).
 
-VelocitySpy tracks TikTok product videos and TikTok Shop listings. It measures how many views each video gains per hour, how many creators post a product, which shops sell it, at what price, and how many units a day.
+VelocitySpy tracks TikTok product videos and TikTok Shop listings. It measures how many views each video gains per hour, how many creators post a product, which shops sell it, at what price, and how many units a day. You do not need a TikTok Shop: TikTok is where the demand is measured, and you sell the product where you want.
 
 ## What is inside
 
