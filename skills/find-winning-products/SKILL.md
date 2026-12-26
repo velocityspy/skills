@@ -68,11 +68,11 @@ Never compare a product's `views_per_hour` with `best_video_peak_views_per_hour`
 
 For each product, best first:
 
-1. Name and its VelocitySpy link.
+1. Name and its VelocitySpy link. Say once what the link is for: on that page they can watch the videos that are climbing and follow the product day by day.
 2. The numbers that decided it, with the time they were read (`read_at`). If a reading is more than two days old, say that it is old.
 3. Why it could work, in one sentence.
 4. What could go wrong, in one sentence. There is always something.
-5. The next step: the video to study, and what to check before buying stock.
+5. The next step: the video to study (it plays on the product's VelocitySpy page), and what to check before buying stock.
 
 If they sell outside TikTok Shop or outside the United States, say once that these numbers show demand on TikTok Shop in the United States, and name what to check for their own market before buying stock: delivery, the price they can charge, sizes or plugs, the season. Then advise a small test.
 
