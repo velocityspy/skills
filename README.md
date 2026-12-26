@@ -48,7 +48,9 @@ Then add the connector: [the steps](https://app.velocityspy.com/connect-ai).
 | Units sold, sales per day | no | no | yes |
 | Questions a day | 50 | 200 | 400 |
 
-When your plan does not show something that matters for the answer, the skill asks your AI to say so once, with the free way to check it by hand.
+Pro can be tried free for 7 days: a card is asked, nothing is charged for 7 days, and you can cancel at any time.
+
+When your plan does not show something that matters for the answer, the skill asks your AI to say so once, with the free way to check it by hand, and with the free trial when your account can still start it.
 
 ## What it does not do
 
