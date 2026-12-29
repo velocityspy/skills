@@ -43,9 +43,10 @@ Then add the connector: [the steps](https://app.velocityspy.com/connect-ai).
 | | Free | Starter | Pro |
 |---|---|---|---|
 | Fastest products | top 30 | all | all |
-| Full product pages | 3 a day | all | all |
-| Search, prices, shops | no | yes | yes |
-| Units sold, sales per day | no | no | yes |
+| Product pages | 3 a day | all | all |
+| Search | no | yes | yes |
+| Shops, prices | first product of the day | yes | yes |
+| Units sold, sales per day | first product of the day | no | yes |
 | Questions a day | 50 | 200 | 400 |
 
 Pro can be tried free for 7 days: a card is asked, nothing is charged for 7 days, and you can cancel at any time.

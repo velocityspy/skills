@@ -52,13 +52,13 @@ Put aside, and say why: big brands, medicines and supplements, weapons, anything
 
 ## 4. Open the best ones
 
-Call `product_details` for as many products as the person asked for, three at most. A Free account opens 3 different products a day: when they want one product, open one. If the tool says the 3 pages are used, judge from the list and say that the videos could not be checked.
+Call `product_details` for as many products as the person asked for, three at most. A Free account opens 3 different products a day: when they want one product, open one. The first product it opens in a day that has TikTok Shop listings comes with its shops, prices and units sold, and the others do not: on a Free account, open the most promising product first. If the tool says the 3 pages are used, judge from the list and say that the videos could not be checked.
 
 - **Is it still rising?** Compare each video's `views_per_hour` with its own `peak_views_per_hour`, and read its `state`. Near the peak and `growing`: still running. Far below, or `quiet`: it is ending.
 - **Is it an old wave?** Read `posted`. A video from months ago with millions of views and a small `views_per_hour` is a wave that has passed, however big the total looks.
 - **Is it one video or a wave?** If the fastest video makes more than half of the product's `views_per_hour`, say so: when that video ends, the speed ends with it.
-- **Does it sell?** (Pro) Views show interest, units show buyers, and a product can have one without the other. `units_sold_per_day` is today's rate. `units_sold` is everything since the listing opened.
-- **Who sells it?** `sellers` counts the TikTok Shop sellers found for it. On a paid plan, look at the price range between shops, and (Pro) at whether one shop takes nearly all the sales.
+- **Does it sell?** (Pro, and the one product a day a Free account sees in full) Views show interest, units show buyers, and a product can have one without the other. `units_sold_per_day` is today's rate. `units_sold` is everything since the listing opened.
+- **Who sells it?** `sellers` counts the TikTok Shop sellers found for it. When the answer lists the shops, look at the price range between them, and when it gives their units sold, at whether one shop takes nearly all the sales.
 - **Why do people watch?** The tools give the link and the caption of a video, not its pictures. Give the link and say what to look for: the first seconds, the problem shown, the result. If you did not watch it, say so; do not describe a scene you have not seen.
 - **Is it seasonal?** Gifts, holidays, weather: say when the reason to buy it disappears.
 
@@ -87,24 +87,27 @@ An answer with a hole in it is risky: the person may think you checked the sales
 | | Free | Starter | Pro |
 |---|---|---|---|
 | Fastest products | top 30 | all | all |
-| Full product pages | 3 a day | all | all |
-| Search, prices, shops that sell it | no | yes | yes |
-| Units sold, sales per day, ratings | no | no | yes |
+| Product pages | 3 a day | all | all |
+| Search | no | yes | yes |
+| Shops that sell it, prices | one product a day | yes | yes |
+| Units sold, sales per day, ratings | one product a day | no | yes |
+
+The one product a day of a Free account is the first it opens that day that has TikTok Shop listings. Its answer says so in `plan`; nothing is missing for that product.
 
 Name the missing check for this product, not the plan in general. For example, on Free, when the note offers the free trial:
 
-> What I could not check: which shops sell it, at what price, and how many units a day. Views show interest, not sales. Your Free plan does not include these. You can see all of it free for 7 days with the trial of the Pro plan: https://app.velocityspy.com/upgrade?start=pro (a card is asked; nothing is charged for 7 days; cancel anytime).
+> What I could not check: which shops sell it, at what price, and how many units a day. Views show interest, not sales. Your Free plan shows these for one product a day, the first one opened, and today that was another product. You can see them for every product free for 7 days with the trial of the Pro plan: https://app.velocityspy.com/upgrade?start=pro (a card is asked; nothing is charged for 7 days; cancel anytime).
 
 On Free, when the note offers no trial (an account gets one):
 
-> What I could not check: which shops sell it, at what price, and how many units a day. Views show interest, not sales. Your Free plan does not include these; Starter shows shops and prices, Pro adds units sold: https://app.velocityspy.com/upgrade
+> What I could not check: which shops sell it, at what price, and how many units a day. Views show interest, not sales. Your Free plan shows these for one product a day, the first one opened, and today that was another product; Starter shows shops and prices for every product, Pro adds units sold: https://app.velocityspy.com/upgrade
 
 And on Starter:
 
 > What I could not check: how many units each shop sells a day. That is in the Pro plan: https://app.velocityspy.com/upgrade
 
 - Say it once in a conversation, after the answer, never before it or instead of it.
-- If they then ask for something the plan does not include, give the free way first (open the product on TikTok Shop, note the "sold" number, look again the next day), then the plan in half a sentence. Give the upgrade link once, not in every message.
+- If they then ask for something the plan does not include, give the free way first (open the product on TikTok Shop, note the "sold" number, look again the next day; on a Free account, also: ask again tomorrow and open this product first), then the plan in half a sentence. Give the upgrade link once, not in every message.
 - Offer the free trial only when the `plan` note offers it, and always with its card: a person who meets the card at the checkout after you kept quiet about it will not trust your next answer.
 - On Pro, and during a free trial, say nothing about plans. If they ask when the trial ends or what comes after, call `my_plan`.
 - If they ask for the price of a plan, call `my_plan` and give its link. Do not quote a price from memory.
