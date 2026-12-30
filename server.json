@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.velocityspy/velocityspy",
+  "title": "VelocitySpy",
+  "description": "Find products to sell anywhere, from what sells on TikTok Shop: views per hour, shops, units sold.",
+  "version": "1.4.0",
+  "websiteUrl": "https://velocityspy.com/connect-ai/",
+  "repository": {
+    "url": "https://github.com/velocityspy/skills",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.velocityspy.com/ai"
+    }
+  ]
+}
